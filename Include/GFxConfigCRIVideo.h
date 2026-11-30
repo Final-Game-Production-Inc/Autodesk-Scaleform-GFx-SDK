@@ -17,6 +17,8 @@ NOTICE    :  CRIWARE Sofdec2 is proprietary commercial software.
              For projects without valid CRI licensing, the recommended video backend
              is GFxConfigFFMpegVideo.h.
 
+             "choose your verdict wisely", At Least, For My Sake.
+
 History     :
 Copyright   :   Copyright 2011 Autodesk, Inc. All Rights reserved.
                      Copyright 2026 Final Game Production Inc. All Rights reserved.
