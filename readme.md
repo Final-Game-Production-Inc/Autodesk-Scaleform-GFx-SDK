@@ -51,7 +51,7 @@ See In [This](https://www.pcgamingwiki.com/wiki/Scaleform_GFx) And [That](https:
 <b><p style="margin:0; line-height:1.2;"> · Legend Of Mir Eternal - Scaleform 4.0.16(HAS GFxIME), See In [Here](https://github.com/x-dev8/CQYH)</p></b>
 
 # Scaleform Developing Tools
-<p style="margin:0; line-height:1.2;"> · FBX Review - Scaleform 4.6.34??(Cuz This Toolsets Has .swf File, And Sclaeform Code Still Exist In Detect It Easy.</p>
+<p style="margin:0; line-height:1.2;"> · FBX Review - Scaleform 4.6.34??(Cuz This Toolsets Embbed .swf File, And Sclaeform Code Still Exist In Detect It Easy.</p>
 
 # In The Future In 203X-204X...
 
